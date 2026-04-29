@@ -1,9 +1,10 @@
 
 Secure Network Design — DesX Zolutions Ltd
+
 A Cisco Packet Tracer network security project designed and implemented as part of MSc Cyber Security at the University of Warwick (WMG). The project simulates a real-world enterprise network design brief: secure a 160-host office network for a fast-growing architectural firm, with five departments, strict inter-departmental access controls, and a DMZ for public-facing services.
 This is the kind of work a Junior Network Security Engineer or Infrastructure Security Engineer would contribute to when designing a segmented enterprise network from scratch.
 
-Scenario
+Scenario: 
 DesX Zolutions Ltd required a secure internal network for 160 employees across five departments with different access requirements. The core engineering challenge was enforcing strict inter-departmental access controls without VLANs — using subnetting and Zone-Based Policy Firewall exclusively — while keeping the entire network within the 192.168.10.0/24 address space.
 
 What Was Built
